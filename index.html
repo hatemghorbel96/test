@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centre de formation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="header">
+        <div>
+            <h1>Centre de formation</h1>
+            <p> Espace d'administration </p>
+        </div>
+        <div id="dateJour">Date et heure</div>
+    </header>
+
+    <nav id="menu">
+        <h2>Menu principal</h2>
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#formations">Formations</a></li>
+        </ul>
+    </nav>
+
+    <main id="contenu">
+        <section id="accueil">
+            <h2>Tableau de bord</h2>
+            <p>Bienvenue dans l'application de gestion du centre de formation.</p>
+
+            <div class="statistiques" id="statistiques">
+                <article class="carte">
+                    <h3>Formations</h3>
+                    <p id="nbFormations">4</p>
+                </article>
+                <article class="carte">
+                    <h3>Apprenants</h3>
+                    <p id="nbApprenants">120</p>
+                </article>
+                <article class="carte">
+                    <h3>Prix moyen</h3>
+                    <p id="prixMoyen">412.50 DT</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="panneau">
+            <h2>Ajouter une formation</h2>
+
+            <div class="formulaire">
+                <div class="champ">
+                    <label for="nomFormation">Nom de la formation</label>
+                    <input type="text" id="nomFormation"
+                           placeholder="Ex. Développement Web">
+                </div>
+
+                <div class="champ">
+                    <label for="prixFormation">Prix (DT)</label>
+                    <input type="text" id="prixFormation"
+                           placeholder="Ex. 450">
+                </div>
+
+                <div class="champ">
+                    <label for="dureeFormation">Durée (heures)</label>
+                    <input type="text" id="dureeFormation"
+                           placeholder="Ex. 40">
+                </div>
+
+                <button type="button" id="btnAjouter">Ajouter la formation</button>
+            </div>
+            <p id="message" aria-live="polite"></p>
+        </section>
+
+        <section class="panneau" id="formations">
+            <h2>Liste des formations</h2>
+
+            <div class="table-responsive">
+                <table id="tableFormations">
+                    <thead>
+                        <tr>
+                            <th>Formation</th>
+                            <th>Prix (DT)</th>
+                            <th>Durée (h)</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="listeFormations">
+                        <tr>
+                            <td>Développement Web</td>
+                            <td>450</td>
+                            <td>40</td>
+                            <td><button type="button" class="btnSupprimer">Supprimer</button></td>
+                        </tr>
+                        <tr>
+                            <td>Python</td>
+                            <td>300</td>
+                            <td>30</td>
+                            <td><button type="button" class="btnSupprimer">Supprimer</button></td>
+                        </tr>
+                        <tr>
+                            <td>Data Science</td>
+                            <td>500</td>
+                            <td>50</td>
+                            <td><button type="button" class="btnSupprimer">Supprimer</button></td>
+                        </tr>
+                        <tr>
+                            <td>Cybersécurité</td>
+                            <td>400</td>
+                            <td>35</td>
+                            <td><button type="button" class="btnSupprimer">Supprimer</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        
+        <section class="panneau">
+            <h2>Outils</h2>
+            <button type="button" id="btnActualiser">Actualiser la page</button>
+            <button type="button" id="btnImprimer">Imprimer</button>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <p>© 2026 - Centre de formation - Tous droits réservés</p>
+    </footer>
+
+    <!-- Le code JavaScript sera ajouté dans le fichier script.js -->
+    <script src="script.js"></script>
+</body>
+</html>

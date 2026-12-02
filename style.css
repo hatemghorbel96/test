@@ -1,0 +1,181 @@
+/* =========================================================
+   TP 7 - Centre de formation
+   Fichier CSS de départ (reconstruit) : à compléter avec CSS Grid
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #263238;
+    background-color: #f3f6fa;
+    min-height: 100vh;
+}
+
+#header {
+    background-color: #173b63;
+    color: white;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+#header h1,
+#header p {
+    margin: 0;
+}
+
+#dateJour {
+    font-size: 0.95rem;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+#menu {
+    background-color: #e3ebf4;
+    padding: 20px;
+}
+
+#contenu {
+    padding: 25px;
+    min-width: 0;
+}
+
+#footer {
+    background-color: #173b63;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+#menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+#menu li {
+    margin: 12px 0;
+}
+
+#menu a {
+    color: #173b63;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#menu a:hover {
+    color: #087e8b;
+}
+
+.statistiques {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.carte {
+    background-color: white;
+    border: 1px solid #dce4ec;
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.carte p {
+    color: #087e8b;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.panneau,
+#accueil {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #e1e7ee;
+}
+
+.formulaire {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    align-items: end;
+}
+
+.champ {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #bdc9d6;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 5px;
+    background-color: #087e8b;
+    color: white;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+button:hover {
+    background-color: #065f69;
+}
+
+#message {
+    min-height: 20px;
+    font-weight: bold;
+}
+
+.succes {
+    color: #16803c;
+}
+
+.erreur {
+    color: #c62828;
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+th,
+td {
+    padding: 11px;
+    border: 1px solid #dce4ec;
+    text-align: left;
+}
+
+th {
+    background-color: #eaf1f8;
+}
+
+.btnSupprimer {
+    background-color: #c0392b;
+}
+
+.btnSupprimer:hover {
+    background-color: #922b21;
+}
